@@ -6,7 +6,7 @@ hart 1 starting
 init: starting sh
 $ sh < xargstest.sh
 $ echo DONE
-$ $ $ $ $ $ $ $ $ $ hello
+$ $ $ $ $ hello
 hello
 hello
-$ $ $ DONEqemu-system-riscv64: terminating on signal 15 from pid 19616 (make)
+$ $ DONE
